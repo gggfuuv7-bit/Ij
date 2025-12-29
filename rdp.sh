@@ -36,7 +36,7 @@ services:
       VERSION: "11"
       USERNAME: "SALMAN"
       PASSWORD: "admin@123"
-      RAM_SIZE: "16G"
+      RAM_SIZE: "8G"
       CPU_CORES: "4"
       DISK_SIZE: "200G"
     devices:
